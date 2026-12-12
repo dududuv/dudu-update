@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "1.24",
-  "url": "https://gitee.com/callmebeyourhate/dudu-update/raw/master/quizpal-1.24.apk",
-  "size": 1124493,
-  "notes": "换新更新源，新增公告。"
+  "versionCode": 26,
+  "versionName": "1.25",
+  "url": "https://cdn.jsdelivr.net/gh/Dududuv/dudu-update@main/quizpal-1.25.apk",
+  "size": 1124441,
+  "notes": "换成 jsDelivr 更新源，公告同步上线。"
 }
