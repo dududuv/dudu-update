@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "1.29",
-  "url": "https://cdn.jsdelivr.net/gh/Dududuv/dudu-update@main/quizpal-1.29.apk",
-  "size": 1125137,
-  "notes": "调整 DeepSeek 通道说明文案。"
+  "versionCode": 31,
+  "versionName": "1.30",
+  "url": "https://cdn.jsdelivr.net/gh/Dududuv/dudu-update@main/quizpal-1.30.apk",
+  "size": 1125597,
+  "notes": "DeepSeek 通道文案更新；更新源改为双通道自动切换。"
 }
