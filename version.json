@@ -1,10 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "1.28",
-  "url": "https://cdn.jsdelivr.net/gh/Dududuv/dudu-update@main/quizpal-1.28.apk",
-  "size": 1125073,
-  "notes": "公告改为随更新一起下发，更稳定。",
-  "noticeId": "2026-12-13-4",
-  "noticeTitle": "",
-  "noticeBody": "嘟嘟 1.28 来了！\n\n· 公告现在随更新一起下发，不会再漏\n· 检查更新更稳\n· 界面细节继续打磨\n\n有问题点「反馈与建议」告诉嘟嘟～"
+  "versionCode": 30,
+  "versionName": "1.29",
+  "url": "https://cdn.jsdelivr.net/gh/Dududuv/dudu-update@main/quizpal-1.29.apk",
+  "size": 1125137,
+  "notes": "调整 DeepSeek 通道说明文案。"
 }
