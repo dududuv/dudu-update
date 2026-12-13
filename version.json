@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "1.31",
-  "url": "https://cdn.jsdelivr.net/gh/Dududuv/dudu-update@main/quizpal-1.31.apk",
-  "size": 1125597,
-  "notes": "更新源双通道，检查更新更可靠。"
+  "versionCode": 33,
+  "versionName": "1.32",
+  "url": "https://cdn.jsdelivr.net/gh/Dududuv/dudu-update@main/quizpal-1.32.apk",
+  "size": 1125601,
+  "notes": "验证更新通道。"
 }
